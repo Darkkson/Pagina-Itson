@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa Académico - Ingeniería en Software ITSON</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="page-header">
+        <nav>
+            <div class="logo">
+                <h2>🎓 ITSON</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="programa.html" class="active">Programa Académico</a></li>
+                <li><a href="contacto.html">Inscríbete</a></li>
+                <li><button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">🌙</button></li>
+            </ul>
+        </nav>
+        <div class="page-header-content">
+            <h1>Programa Académico</h1>
+            <p>Conoce nuestro plan de estudios diseñado para formar profesionales de élite</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Duración y Modalidad -->
+        <section class="program-info">
+            <h2 class="section-title">Información General</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>⏱️ Duración</h3>
+                    <p>9 semestres (4.5 años)</p>
+                </div>
+                <div class="info-card">
+                    <h3>🎓 Título</h3>
+                    <p>Ingeniero en Software</p>
+                </div>
+                <div class="info-card">
+                    <h3>📚 Modalidad</h3>
+                    <p>Presencial / Híbrida</p>
+                </div>
+                <div class="info-card">
+                    <h3>🌟 Nivel</h3>
+                    <p>Licenciatura</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plan de Estudios -->
+        <section class="curriculum">
+            <h2 class="section-title">Tópicos de la Carrera</h2>
+            <p class="topic-instruction">Haz clic en cada tópico para conocer más información</p>
+
+            <div class="curriculum-tabs">
+                <button class="tab-btn active" data-tab="foundations">Fundamentos</button>
+                <button class="tab-btn" data-tab="development">Desarrollo</button>
+                <button class="tab-btn" data-tab="advanced">Avanzado</button>
+                <button class="tab-btn" data-tab="specialization">Especialización</button>
+            </div>
+
+            <div class="curriculum-content">
+                <div class="tab-content active" id="foundations">
+                    <h3>Tópicos Fundamentales</h3>
+                    <div class="topics-grid">
+                        <div class="topic-card" data-topic="programacion">
+                            <h4>💻 Fundamentos de Programación</h4>
+                            <p class="topic-preview">Aprende los conceptos básicos de la programación</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Introducción a la lógica de programación, algoritmos, estructuras de control y resolución de problemas computacionales. Aprenderás a programar en lenguajes como Python y C++.</p>
+                                <p><strong>Aplicación:</strong> Base fundamental para todas las áreas del desarrollo de software.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="estructuras">
+                            <h4>📊 Estructuras de Datos</h4>
+                            <p class="topic-preview">Organiza y gestiona datos eficientemente</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Estudio de listas, pilas, colas, árboles, grafos y tablas hash. Aprenderás cómo organizar datos para optimizar el rendimiento de tus aplicaciones.</p>
+                                <p><strong>Aplicación:</strong> Esencial para crear software eficiente y escalable.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="algoritmos">
+                            <h4>🧮 Algoritmos y Complejidad</h4>
+                            <p class="topic-preview">Optimiza tus soluciones de software</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Análisis de algoritmos de búsqueda, ordenamiento y optimización. Estudiarás la complejidad temporal y espacial para crear soluciones eficientes.</p>
+                                <p><strong>Aplicación:</strong> Fundamental para resolver problemas complejos de manera óptima.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="basesdatos">
+                            <h4>🗄️ Bases de Datos</h4>
+                            <p class="topic-preview">Gestiona la información de tus aplicaciones</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Diseño y gestión de bases de datos relacionales y NoSQL. Aprenderás SQL, modelado de datos y optimización de consultas.</p>
+                                <p><strong>Aplicación:</strong> Crítico para cualquier aplicación que maneje información.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="poo">
+                            <h4>🎯 Programación Orientada a Objetos</h4>
+                            <p class="topic-preview">Diseña software modular y reutilizable</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Conceptos de clases, objetos, herencia, polimorfismo y encapsulación. Aprenderás a diseñar sistemas orientados a objetos con Java y C#.</p>
+                                <p><strong>Aplicación:</strong> Paradigma principal en el desarrollo de software moderno.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="matematicas">
+                            <h4>📐 Matemáticas Discretas</h4>
+                            <p class="topic-preview">Fundamentos matemáticos de la computación</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Lógica, teoría de conjuntos, grafos y combinatoria aplicados a la computación. Base matemática para algoritmos y estructuras de datos.</p>
+                                <p><strong>Aplicación:</strong> Fundamental para el pensamiento computacional y la resolución de problemas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="development">
+                    <h3>Tópicos de Desarrollo</h3>
+                    <div class="topics-grid">
+                        <div class="topic-card" data-topic="web">
+                            <h4>🌐 Desarrollo Web</h4>
+                            <p class="topic-preview">Crea aplicaciones web modernas</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> HTML, CSS, JavaScript, frameworks modernos como React, Angular y Vue.js. Desarrollo frontend y backend con Node.js.</p>
+                                <p><strong>Aplicación:</strong> Desarrollo de sitios web y aplicaciones web completas.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="ingsoft">
+                            <h4>⚙️ Ingeniería de Software</h4>
+                            <p class="topic-preview">Gestiona proyectos de software profesionalmente</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Metodologías ágiles (Scrum, Kanban), ciclo de vida del software, análisis de requisitos y gestión de proyectos.</p>
+                                <p><strong>Aplicación:</strong> Esencial para trabajar en equipos de desarrollo profesionales.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="so">
+                            <h4>💾 Sistemas Operativos</h4>
+                            <p class="topic-preview">Comprende cómo funcionan los sistemas</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Gestión de procesos, memoria, archivos y dispositivos. Estudio de Linux, Windows y conceptos de virtualización.</p>
+                                <p><strong>Aplicación:</strong> Fundamental para desarrollo de bajo nivel y administración de sistemas.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="redes">
+                            <h4>🌍 Redes de Computadoras</h4>
+                            <p class="topic-preview">Conecta sistemas y aplicaciones</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Protocolos TCP/IP, arquitectura de redes, seguridad en redes y comunicación entre sistemas distribuidos.</p>
+                                <p><strong>Aplicación:</strong> Crucial para aplicaciones distribuidas y servicios en la nube.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="arquitectura">
+                            <h4>🏗️ Arquitectura de Software</h4>
+                            <p class="topic-preview">Diseña sistemas escalables</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Patrones de diseño, microservicios, arquitecturas monolíticas vs distribuidas, y mejores prácticas de diseño de software.</p>
+                                <p><strong>Aplicación:</strong> Fundamental para diseñar sistemas complejos y escalables.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="movil">
+                            <h4>📱 Desarrollo Móvil</h4>
+                            <p class="topic-preview">Crea apps para iOS y Android</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Desarrollo nativo con Swift/Kotlin y multiplataforma con React Native o Flutter. Diseño de interfaces y experiencia de usuario móvil.</p>
+                                <p><strong>Aplicación:</strong> Desarrollo de aplicaciones para dispositivos móviles.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="advanced">
+                    <h3>Tópicos Avanzados</h3>
+                    <div class="topics-grid">
+                        <div class="topic-card" data-topic="ia">
+                            <h4>🤖 Inteligencia Artificial</h4>
+                            <p class="topic-preview">Crea sistemas inteligentes</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Machine Learning, redes neuronales, procesamiento de lenguaje natural y visión por computadora. Uso de frameworks como TensorFlow y PyTorch.</p>
+                                <p><strong>Aplicación:</strong> Desarrollo de sistemas inteligentes y automatización avanzada.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="seguridad">
+                            <h4>🔒 Seguridad Informática</h4>
+                            <p class="topic-preview">Protege sistemas y datos</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Criptografía, seguridad en aplicaciones web, ethical hacking, análisis de vulnerabilidades y protección de datos.</p>
+                                <p><strong>Aplicación:</strong> Esencial para proteger aplicaciones y datos sensibles.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="cloud">
+                            <h4>☁️ Cloud Computing</h4>
+                            <p class="topic-preview">Despliega en la nube</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> AWS, Azure, Google Cloud Platform, servicios serverless, contenedores y orquestación con Kubernetes.</p>
+                                <p><strong>Aplicación:</strong> Despliegue y gestión de aplicaciones en infraestructura cloud.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="devops">
+                            <h4>🚀 DevOps y CI/CD</h4>
+                            <p class="topic-preview">Automatiza el desarrollo</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Integración y despliegue continuos, Docker, Jenkins, GitLab CI, automatización de pruebas y monitoreo de aplicaciones.</p>
+                                <p><strong>Aplicación:</strong> Optimización del ciclo de desarrollo y despliegue de software.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="gestion">
+                            <h4>📋 Gestión de Proyectos</h4>
+                            <p class="topic-preview">Lidera equipos de desarrollo</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Scrum, Kanban, gestión de recursos, estimación de proyectos y liderazgo de equipos ágiles.</p>
+                                <p><strong>Aplicación:</strong> Coordinación efectiva de proyectos de software.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="calidad">
+                            <h4>✅ Calidad de Software</h4>
+                            <p class="topic-preview">Asegura la excelencia</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Testing automatizado, pruebas unitarias, de integración y end-to-end. TDD, BDD y estrategias de QA.</p>
+                                <p><strong>Aplicación:</strong> Garantizar la calidad y confiabilidad del software.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="specialization">
+                    <h3>Tópicos de Especialización</h3>
+                    <div class="topics-grid">
+                        <div class="topic-card" data-topic="proyecto">
+                            <h4>🎓 Proyecto de Titulación</h4>
+                            <p class="topic-preview">Desarrolla tu proyecto profesional</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Proyecto integrador que aplica todos los conocimientos adquiridos. Puede ser desarrollo de software, investigación o emprendimiento tecnológico.</p>
+                                <p><strong>Aplicación:</strong> Demostración de competencias profesionales completas.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="blockchain">
+                            <h4>⛓️ Blockchain y Web3</h4>
+                            <p class="topic-preview">Tecnologías descentralizadas</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Desarrollo de contratos inteligentes, DApps, criptomonedas y aplicaciones descentralizadas en Ethereum y otras plataformas.</p>
+                                <p><strong>Aplicación:</strong> Desarrollo en la nueva generación de aplicaciones web.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="emprendimiento">
+                            <h4>💡 Emprendimiento Tecnológico</h4>
+                            <p class="topic-preview">Crea tu propia startup</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Modelos de negocio, pitch, validación de ideas, lean startup y gestión de empresas tecnológicas.</p>
+                                <p><strong>Aplicación:</strong> Desarrollo de proyectos empresariales innovadores.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="etica">
+                            <h4>⚖️ Ética Profesional</h4>
+                            <p class="topic-preview">Desarrolla con responsabilidad</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Ética en el desarrollo de software, privacidad de datos, impacto social de la tecnología y responsabilidad profesional.</p>
+                                <p><strong>Aplicación:</strong> Desarrollo responsable y consciente de tecnología.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="practicas">
+                            <h4>💼 Prácticas Profesionales</h4>
+                            <p class="topic-preview">Experiencia en la industria</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Experiencia laboral real en empresas del sector tecnológico. Aplicación de conocimientos en entornos profesionales.</p>
+                                <p><strong>Aplicación:</strong> Transición efectiva al mundo laboral.</p>
+                            </div>
+                        </div>
+
+                        <div class="topic-card" data-topic="datascience">
+                            <h4>📊 Ciencia de Datos</h4>
+                            <p class="topic-preview">Analiza y visualiza datos</p>
+                            <div class="topic-details">
+                                <p><strong>Descripción:</strong> Análisis de datos, estadística aplicada, visualización de datos con herramientas como Python, R y Power BI.</p>
+                                <p><strong>Aplicación:</strong> Extracción de insights valiosos de grandes volúmenes de datos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Áreas de Especialización -->
+        <section class="specializations">
+            <h2 class="section-title">Áreas de Especialización</h2>
+            <div class="spec-grid">
+                <div class="spec-card">
+                    <h3>🤖 Inteligencia Artificial</h3>
+                    <p>Machine Learning, Deep Learning y procesamiento de lenguaje natural</p>
+                </div>
+                <div class="spec-card">
+                    <h3>📱 Desarrollo de Aplicaciones</h3>
+                    <p>Apps móviles y web con las últimas tecnologías</p>
+                </div>
+                <div class="spec-card">
+                    <h3>☁️ Cloud & DevOps</h3>
+                    <p>Infraestructura en la nube y automatización de procesos</p>
+                </div>
+                <div class="spec-card">
+                    <h3>🔒 Ciberseguridad</h3>
+                    <p>Protección de sistemas y datos empresariales</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Imagen de instalaciones -->
+        <section class="facilities">
+            <figure>
+                <img src="imagenes/img1.png" alt="Instalaciones ITSON">
+                <figcaption>Nuestros laboratorios en ITSON están equipados con la última tecnología</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Instituto Tecnológico de Sonora</h3>
+                <p>Formando profesionales de excelencia desde 1955</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="programa.html">Programa</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📧 admisiones@itson.edu.mx</p>
+                <p>📱 +52 (644) 410-0900</p>
+                <p>📍 Ciudad Obregón, Sonora</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Instituto Tecnológico de Sonora - Ingeniería en Software. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
